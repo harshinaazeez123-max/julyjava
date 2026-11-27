@@ -18,6 +18,7 @@ public class FBTestdetails {
 	@BeforeClass
 	public void envsetup()
 	{
+		System.out.println("hi");
 		driver = new ChromeDriver();
 		driver.get(url);
 		driver.manage().window().maximize();
